@@ -30,5 +30,5 @@ test('손으로 센 값과 같다', () => {
 });
 test('페이지에 꼭 있어야 하는 말', () => {
   const h = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
-  for (const s of ['검토를 받지 않았고', '119', 'CC BY 2.0', '14.4번', '11.8번', '10.3번']) assert.ok(h.includes(s), s);
+  for (const s of ['검토를 받지 않았고', '119', '1670-5529', 'CC BY 2.0', '14.4번', '11.8번', '10.3번']) assert.ok(h.includes(s), s);
 });
